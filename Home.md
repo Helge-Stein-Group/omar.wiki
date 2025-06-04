@@ -38,31 +38,23 @@ To enable practical use on modern hardware, `omar` includes two compute backends
 
 This wiki is organized into the following pages:
 
-### 1. \[\[Getting Started|WikiPage]]
+### 1. \[\[Getting Started|Getting Started]]
 
 How to install `omar`, set up the environment, and run your first model.
 
-### 2. \[\[Background|WikiPage]]
+### 2. \[\[Background|Background]]
 
 Explanation of the grow-prune strategy.
 
-### 3. \[\[API Reference|WikiPage]]
+### 3. \[\[API Reference|API Reference]]
 
 Detailed reference for the `OMAR` class and its methods.
 
-### 4. \[\[Performance Benchmarks|WikiPage]]
+### 4. \[\[Performance Benchmarks|Performance Benchmarks]]
 
 Backend comparisons and runtime scaling data.
 
-### 5. \[\[Examples|WikiPage]]
-
-Sample use cases including visualization of basis functions.
-
-### 6. \[\[Limitations|WikiPage]]
-
-Where and why `omar` may struggle (e.g., highly nonlinear functions).
-
-### 7. \[\[Contributing|WikiPage]]
+### 5. \[\[Contributing|Contributing]]
 
 How to contribute to the project, report issues, or submit pull requests.
 
