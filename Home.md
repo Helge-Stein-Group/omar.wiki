@@ -60,7 +60,7 @@ How to contribute to the project, report issues, or submit pull requests.
 
 ---
 
-**Get Started:** Begin with the \[\[Getting Started|WikiPage]] page to install and run your first `omar` model.
+**Get Started:** Begin with the \[\[Getting Started|Getting Started]] page to install and run your first `omar` model.
 
 ---
 
