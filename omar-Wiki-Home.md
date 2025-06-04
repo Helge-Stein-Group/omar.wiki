@@ -72,7 +72,7 @@ How to contribute to the project, report issues, or submit pull requests.
 
 ---
 
-### Citations
+## Citations
 
 * Friedman, J. H. (1991). Multivariate adaptive regression splines. *The Annals of Statistics*, 19(1), 1–67. [[JSTOR](http://www.jstor.org/stable/10.2307/2241837)](http://www.jstor.org/stable/10.2307/2241837)
 * Friedman, J. H. (1993). Fast MARS. *Technical Report No. 110*, Stanford University.
