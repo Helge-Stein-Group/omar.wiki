@@ -38,29 +38,29 @@ To enable practical use on modern hardware, `omar` includes two compute backends
 
 This wiki is organized into the following pages:
 
-### 1. \[\[Getting Started|Getting Started]]
+### 1. \[\[Getting Started|1. Getting Started]]
 
 How to install `omar`, set up the environment, and run your first model.
 
-### 2. \[\[Background|Background]]
+### 2. \[\[Background|2. Background]]
 
 Explanation of the grow-prune strategy.
 
-### 3. \[\[API Reference|API Reference]]
+### 3. \[\[API Reference|3. API Reference]]
 
 Detailed reference for the `OMAR` class and its methods.
 
-### 4. \[\[Performance Benchmarks|Performance Benchmarks]]
+### 4. \[\[Performance Benchmarks|4. Performance Benchmarks]]
 
 Backend comparisons and runtime scaling data.
 
-### 5. \[\[Contributing|Contributing]]
+### 5. \[\[Contributing|5. Contributing]]
 
 How to contribute to the project, report issues, or submit pull requests.
 
 ---
 
-**Get Started:** Begin with the \[\[Getting Started|Getting Started]] page to install and run your first `omar` model.
+**Get Started:** Begin with the \[\[Getting Started|1. Getting Started]] page to install and run your first `omar` model.
 
 ---
 
