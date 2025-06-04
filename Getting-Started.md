@@ -75,7 +75,7 @@ print("\nModel Structure:")
 print(model)
 ```
 
-Example output:
+Example output, where a small "₊" indicates positive i.e. max(x, 0):
 
 ```
 Model Structure:
