@@ -1,4 +1,4 @@
-Welcome to the **omar** wiki! This space is dedicated to helping you understand, use, and contribute to `omar`, a Python package for discovering linear structure in complex, high-dimensional datasets. It implements a modernized version of the Multivariate Adaptive Regression Splines (MARS) algorithm with improved numerical efficiency, based on modern rank-one update strategies and optional Fortran acceleration.
+Welcome to the **omar** wiki! This space is dedicated to helping you understand, use, and contribute to `omar`, a Python package for discovering localised, linear structure in complex, high-dimensional datasets. It implements a modernized version of the Multivariate Adaptive Regression Splines (MARS) algorithm with improved numerical efficiency, based on modern rank-one update strategies and optional Fortran acceleration.
 
 ## What is omar?
 
